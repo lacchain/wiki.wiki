@@ -1,1 +1,1 @@
-Welcome to the LACChain WIKI. In this site, you will find the most relevant resources about the LACChain Global Alliance. Check the different Pages in the panel located on the right.
+Welcome to the LACChain WIKI. On this site, you will find the most relevant resources about the LACChain Global Alliance. Check the different Pages in the panel located on the right.
